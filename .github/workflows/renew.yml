@@ -29,24 +29,6 @@ jobs:
           # DNSHE 多账号密钥（支持多个账号，编号从 1 开始，最多 10 个）：
           DNSHE_API_KEY_1: ${{ secrets.cfsd_a28f4ce4ae2362b3cf0e9f1606529b74 }}
           DNSHE_API_SECRET_1: ${{ secrets.b4cd6546ae87efc6d1b39bd697a55fc840759874edbb865b2f270dba395bd6cf }}
-          DNSHE_API_KEY_2: ${{ secrets.DNSHE_API_KEY_2 }}
-          DNSHE_API_SECRET_2: ${{ secrets.DNSHE_API_SECRET_2 }}
-          DNSHE_API_KEY_3: ${{ secrets.DNSHE_API_KEY_3 }}
-          DNSHE_API_SECRET_3: ${{ secrets.DNSHE_API_SECRET_3 }}
-          DNSHE_API_KEY_4: ${{ secrets.DNSHE_API_KEY_4 }}
-          DNSHE_API_SECRET_4: ${{ secrets.DNSHE_API_SECRET_4 }}
-          DNSHE_API_KEY_5: ${{ secrets.DNSHE_API_KEY_5 }}
-          DNSHE_API_SECRET_5: ${{ secrets.DNSHE_API_SECRET_5 }}
-          DNSHE_API_KEY_6: ${{ secrets.DNSHE_API_KEY_6 }}
-          DNSHE_API_SECRET_6: ${{ secrets.DNSHE_API_SECRET_6 }}
-          DNSHE_API_KEY_7: ${{ secrets.DNSHE_API_KEY_7 }}
-          DNSHE_API_SECRET_7: ${{ secrets.DNSHE_API_SECRET_7 }}
-          DNSHE_API_KEY_8: ${{ secrets.DNSHE_API_KEY_8 }}
-          DNSHE_API_SECRET_8: ${{ secrets.DNSHE_API_SECRET_8 }}
-          DNSHE_API_KEY_9: ${{ secrets.DNSHE_API_KEY_9 }}
-          DNSHE_API_SECRET_9: ${{ secrets.DNSHE_API_SECRET_9 }}
-          DNSHE_API_KEY_10: ${{ secrets.DNSHE_API_KEY_10 }}
-          DNSHE_API_SECRET_10: ${{ secrets.DNSHE_API_SECRET_10 }}
           # SMTP 邮件通知（保持原有不变）：
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
