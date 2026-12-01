@@ -27,8 +27,8 @@ jobs:
         env:
           # 以下变量需在仓库 Settings -> Secrets -> Actions 中配置
           # DNSHE 多账号密钥（支持多个账号，编号从 1 开始，最多 10 个）：
-          DNSHE_API_KEY_1: ${{ secrets.cfsd_a28f4ce4ae2362b3cf0e9f1606529b74 }}
-          DNSHE_API_SECRET_1: ${{ secrets.b4cd6546ae87efc6d1b39bd697a55fc840759874edbb865b2f270dba395bd6cf }}
+          DNSHE_API_KEY_1: cfsd_a28f4ce4ae2362b3cf0e9f1606529b74
+          DNSHE_API_SECRET_1: b4cd6546ae87efc6d1b39bd697a55fc840759874edbb865b2f270dba395bd6cf
           # SMTP 邮件通知（保持原有不变）：
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
